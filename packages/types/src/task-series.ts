@@ -198,6 +198,12 @@ export interface CreateTaskSeriesInput {
    * Format: YYYY-MM-DD
    */
   endDate?: string;
+
+  /**
+   * Optional existing task ID to attach as the series' first instance
+   * instead of creating a duplicate task.
+   */
+  sourceTaskId?: string;
 }
 
 /**
